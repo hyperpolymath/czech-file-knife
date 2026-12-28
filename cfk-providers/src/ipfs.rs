@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MPL-2.0
 //! IPFS storage backend
 //!
 //! Content-addressed distributed file system.
