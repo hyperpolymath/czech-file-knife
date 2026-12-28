@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MPL-2.0
 //! Platform-specific abstractions
 //!
 //! Supports: Linux, macOS, Windows, iOS, Android, Minix, z/OS, RISC-V
