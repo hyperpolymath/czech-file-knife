@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MPL-2.0
 //! Storage providers for Czech File Knife
 //!
 //! Supports 15+ backends: local, cloud, distributed, and exotic filesystems.
