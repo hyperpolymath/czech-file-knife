@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MPL-2.0
 //! Offline caching layer for Czech File Knife
 //!
 //! Features:
