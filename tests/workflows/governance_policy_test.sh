@@ -8,7 +8,7 @@
 # workflow.
 # PR #257 adds the proof-policy mapping and adopts canon 2.1.3; canon 2.1.4 (an
 # editorial PATCH: criteria and gates hashes unchanged) followed, and canon
-# 2.1.5 (a PATCH: the gate table 0.3.1 and the applicability policy changed,
+# 2.2.0 (a PATCH: the gate table 0.3.1 and the applicability policy changed,
 # the criteria did not) is adopted here. Since that
 # change is documentation and configuration only, check its published contract
 # here without invoking any proof compiler or making network requests.
@@ -223,9 +223,9 @@ console.log("PASS: new proof instructions require needs, verification, rechecks 
 const field = (key) => execFileSync("bash", [resolve(root, "scripts/deed-field.sh"),
   resolve(root, "czech-file-knife_chora.deed"), "canon", key], { encoding: "utf8" }).trim();
 assert.deepEqual([field("version"), field("criteria-sha256"), field("gates-sha256")], [
-  "2.1.5",
+  "2.2.0",
   "6a5aa8857bd0d0d58ef48827938ca17c251b6b854dacf59d306388d61694d82a",
-  "5c510bba025be718deebb12d0333bfe7db2da43c66578b728b1a334df65290b1",
-], "canon 2.1.5 keeps the criteria identity and adopts the gate table 0.3.1 identity");
-console.log("PASS: the deed adopts the complete canon 2.1.5 identity");
+  "96caff54084c3b2de640f39946a2544970f2e45c437659df071d44752129daf8",
+], "canon 2.2.0 keeps the criteria identity and adopts the released gate table identity");
+console.log("PASS: the deed adopts the complete canon 2.2.0 identity");
 JS
