@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MPL-2.0
 //! S3-compatible storage backend
 //!
 //! Works with AWS S3, MinIO, Wasabi, DigitalOcean Spaces, Backblaze B2,
