@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: MPL-2.0
 # Checks for all required dependencies (Haskell, Elixir, Bun, Podman, Nickel)
 
 set -e
