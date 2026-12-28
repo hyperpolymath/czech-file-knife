@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MPL-2.0
 //! Dropbox storage backend
 //!
 //! Full implementation of Dropbox API v2 with OAuth 2.0 + PKCE authentication.
