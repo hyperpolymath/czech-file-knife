@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MPL-2.0
 //! Box.com storage backend
 //!
 //! Box API implementation with OAuth 2.0 authentication.
