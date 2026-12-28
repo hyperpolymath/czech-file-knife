@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MPL-2.0
 //! Operation options
 
 use serde::{Deserialize, Serialize};
