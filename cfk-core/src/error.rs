@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MPL-2.0
 //! Error types for Czech File Knife
 
 use thiserror::Error;
