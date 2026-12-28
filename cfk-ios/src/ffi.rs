@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MPL-2.0
 //! C FFI layer for iOS integration
 //!
 //! This module exposes a C API that can be called from Swift/Objective-C.

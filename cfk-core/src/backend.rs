@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MPL-2.0
 //! Storage backend trait
 
 use async_trait::async_trait;

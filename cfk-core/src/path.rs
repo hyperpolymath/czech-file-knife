@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MPL-2.0
 //! Virtual path abstraction
 
 use serde::{Deserialize, Serialize};

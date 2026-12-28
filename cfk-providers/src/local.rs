@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MPL-2.0
 //! Local filesystem backend
 
 use async_trait::async_trait;

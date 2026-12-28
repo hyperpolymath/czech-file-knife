@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MPL-2.0
 //! Czech File Knife Core
 //!
 //! Core traits, types, and abstractions for the unified filesystem interface.

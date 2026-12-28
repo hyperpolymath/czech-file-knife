@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MPL-2.0
 //! File and directory metadata
 
 use chrono::{DateTime, Utc};

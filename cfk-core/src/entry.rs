@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MPL-2.0
 //! File system entries
 
 use crate::{Metadata, VirtualPath};

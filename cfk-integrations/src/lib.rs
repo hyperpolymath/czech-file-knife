@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MPL-2.0
 //! External tool integrations for Czech File Knife
 //!
 //! Integrates: aria2, agrep, pandoc, tesseract OCR, eza

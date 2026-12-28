@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: MPL-2.0
 #
-# The toolchain for this repository (idris2 zig). Rendered at mint by
+# The toolchain for this repository (rust idris2 zig). Rendered at mint by
 # scripts/render-mise.sh from the languages the tree declares; the language→tool
 # table is build/just/provision-lib.sh's, so this file and `just doctor` cannot
 # disagree. Specs are `latest`; mise.lock records the concrete version and
@@ -20,5 +20,6 @@ lockfile = true
 just = "latest"
 shellcheck = "latest"     # the shell scripts
 yq = "latest"             # scripts/kyaml-format.sh (KYAML configs)
+rust = "latest"           # the detected Rust workspace
 zig = "latest"
 trivy = "latest"          # just deps-audit

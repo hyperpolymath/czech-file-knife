@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 {
   meta = {
     manifestVersion = "1.0.0",

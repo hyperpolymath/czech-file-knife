@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MPL-2.0
 //! 9P/Plan 9 filesystem protocol backend
 //!
 //! Used in WSL2 (drvfs), QEMU/KVM (virtio-9p), and Plan 9/Inferno systems.

@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MPL-2.0
 //! Ceph storage backend
 //!
 //! Distributed object storage via RADOS, CephFS, or S3/Swift gateway.

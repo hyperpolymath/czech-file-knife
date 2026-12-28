@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MPL-2.0
 //! File Provider Domain management
 //!
 //! Maps to NSFileProviderDomain in iOS.

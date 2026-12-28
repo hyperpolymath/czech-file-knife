@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MPL-2.0
 //! Syncthing storage backend
 //!
 //! Connects to Syncthing's REST API to expose synced folders.

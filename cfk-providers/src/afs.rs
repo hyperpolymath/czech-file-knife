@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MPL-2.0
 //! Andrew File System (AFS) storage backend
 //!
 //! OpenAFS client implementation with Kerberos authentication.

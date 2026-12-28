@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: MPL-2.0
 # Starts container services and ensures the Kafka topic exists.
 
 set -e

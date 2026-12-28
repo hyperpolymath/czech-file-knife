@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: MPL-2.0
 # Build stage
-FROM docker.io/library/rust:1.85-slim-bookworm AS builder
+FROM docker.io/library/rust:1.85-slim-bookworm@sha256:9f841bbe9e7d8e37ceb96ed907265a3a0df7f44e3737d0b100e7907a679acb36 AS builder
 
 WORKDIR /build
 
@@ -17,7 +17,7 @@ COPY . .
 RUN cargo build --release -p cfk-cli
 
 # Runtime stage
-FROM cgr.dev/chainguard/wolfi-base:latest
+FROM cgr.dev/chainguard/wolfi-base:latest@sha256:d833404331d631805e1536ec3633393504232549c1347a4b7fd008535d4874bf
 
 LABEL org.opencontainers.image.source="https://github.com/hyperpolymath/czech-file-knife"
 LABEL org.opencontainers.image.description="Czech File Knife - Universal file management tool"

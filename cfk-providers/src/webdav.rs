@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MPL-2.0
 //! WebDAV storage backend
 //!
 //! HTTP-based distributed authoring and versioning protocol.

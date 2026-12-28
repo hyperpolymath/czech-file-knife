@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MPL-2.0
 //! Google Drive storage backend
 //!
 //! Full implementation of Google Drive API v3 with OAuth 2.0 + PKCE authentication.
