@@ -8,8 +8,9 @@
 # workflow.
 # PR #257 adds the proof-policy mapping and adopts canon 2.1.3; canon 2.1.4 (an
 # editorial PATCH: criteria and gates hashes unchanged) followed, and canon
-# 2.2.0 (a PATCH: the gate table 0.3.1 and the applicability policy changed,
-# the criteria did not) is adopted here. Since that
+# 2.1.5 (a PATCH: the gate table 0.3.1 and the applicability policy changed,
+# the criteria did not) followed; canon 2.2.0 (released gate table, criteria
+# unchanged) is adopted in PR #25. Since that
 # change is documentation and configuration only, check its published contract
 # here without invoking any proof compiler or making network requests.
 # Usage: bash tests/workflows/governance_policy_test.sh
