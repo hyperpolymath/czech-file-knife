@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MPL-2.0
 //! pandoc integration for document format conversion
 //!
 //! Supports: markdown, docx, pdf, html, epub, rst, latex, and 40+ formats
