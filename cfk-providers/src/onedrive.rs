@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MPL-2.0
 //! OneDrive storage backend
 //!
 //! Microsoft Graph API implementation for OneDrive Personal and Business.
