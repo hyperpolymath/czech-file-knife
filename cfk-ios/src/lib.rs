@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MPL-2.0
 //! iOS File Provider extension for Czech File Knife
 //!
 //! This crate provides iOS integration via Apple's File Provider framework.
