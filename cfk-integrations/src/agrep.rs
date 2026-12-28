@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MPL-2.0
 //! agrep integration for approximate/fuzzy grep
 //!
 //! agrep allows errors in pattern matching (Levenshtein distance)
