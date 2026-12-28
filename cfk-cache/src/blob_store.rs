@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MPL-2.0
 //! Content-addressed blob storage
 //!
 //! Stores file content using BLAKE3 hashes for deduplication.
