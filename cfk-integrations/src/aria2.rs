@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MPL-2.0
 //! aria2 integration for high-speed downloads
 //!
 //! aria2 supports: HTTP/HTTPS, FTP, SFTP, BitTorrent, Metalink
